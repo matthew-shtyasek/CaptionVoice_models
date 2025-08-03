@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Torch / model weights
+*.pt
+*.pth
+*.ckpt
+
+# Env files
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.so
+*.dylib
+
+# Model cache
+transformers_cache/
+huggingface/
+.cache/
+*.log
+
+# Outputs
+*.out
+*.bak
+*.tmp
+
+
+*cache
+*.pt

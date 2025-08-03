@@ -1,0 +1,17 @@
+name: "translate"
+backend: "python"
+max_batch_size: 8
+input [
+  {
+    name: "text"
+    data_type: TYPE_STRING
+    dims: [ -1 ]
+  }
+]
+output [
+  {
+    name: "translated"
+    data_type: TYPE_STRING
+    dims: [ -1 ]
+  }
+]

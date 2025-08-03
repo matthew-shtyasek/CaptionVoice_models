@@ -1,0 +1,23 @@
+name: "image_caption"
+backend: "python"
+
+max_batch_size: 16
+
+input [
+  {
+    name: "image"
+    data_type: TYPE_FP32
+    dims: [3, 224, 224]
+  }
+]
+output [
+  {
+    name: "output_ids"
+    data_type: TYPE_INT64
+    dims: [ -1 ]
+  }
+]
+
+dynamic_batching {
+  max_queue_delay_microseconds: 1000
+}
